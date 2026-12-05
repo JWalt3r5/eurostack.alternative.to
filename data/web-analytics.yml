@@ -5,7 +5,7 @@ category:
     Privacy-friendly, EU-hosted site analytics instead of Google Analytics.
   alternative_to:
     - Google Analytics
-  updated: 2026-07-06
+  updated: 2026-12-05
 
 tools:
   - name: Plausible Analytics
@@ -26,3 +26,27 @@ tools:
     sources:
       - url: https://plausible.io/#pricing
         verified: 2026-07-06
+  - name: TrustAnalytics
+    url: https://www.trustcomponent.com/en/products/analytics
+    hq: Munich, Germany
+    flag: "🇩🇪"
+    license: Proprietary
+    hosting: cloud
+    data_residency: EU-hosted by Trustcaptcha GmbH.
+    free_tier: One website, 10,000 page views and events combined per month, 30 days of history.
+    paid_from: Solo from €14/month.
+    best_for: Teams measuring website traffic and conversion goals without cookies by default.
+    notes: >
+      The free tier includes custom events and goals. Funnels and longer retention
+      are available on paid plans.
+    alternative_to:
+      - Google Analytics
+    links:
+      - { label: Pricing, url: https://www.trustcomponent.com/en/products/analytics/pricing }
+    sources:
+      - url: https://www.trustcomponent.com/en/legal/legal-notice
+        verified: 2026-12-05
+      - url: https://www.trustcomponent.com/en/products/analytics
+        verified: 2026-12-05
+      - url: https://www.trustcomponent.com/en/products/analytics/pricing
+        verified: 2026-12-05
